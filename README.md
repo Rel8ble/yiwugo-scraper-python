@@ -29,7 +29,7 @@ run = client.actor("rel8ble/yiwugo-scraper").call(run_input={
     "maxResultsPerSearch": 50,
     "maxMoq": 100,
 })
-for p in client.dataset(run["defaultDatasetId"]).iterate_items():
+for p in client.dataset(run.default_dataset_id).iterate_items():
     print(p["shopName"], p.get("priceText"), p.get("moqText"), p.get("market"), p.get("boothNumber"))
 ```
 

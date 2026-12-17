@@ -27,7 +27,7 @@ def fetch(args):
     if args.max_moq:
         run_input["maxMoq"] = args.max_moq
     run = client.actor("rel8ble/yiwugo-scraper").call(run_input=run_input)
-    return list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    return list(client.dataset(run.default_dataset_id).iterate_items())
 
 
 def main():
